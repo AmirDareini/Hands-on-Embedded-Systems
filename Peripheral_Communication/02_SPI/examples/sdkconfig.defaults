@@ -1,0 +1,2 @@
+# App defaults. Choose chip with: idf.py set-target esp32
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
